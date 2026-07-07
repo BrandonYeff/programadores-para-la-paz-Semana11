@@ -1,0 +1,23 @@
+Entidad: Reporte
+
+Campos principales:
+- id
+- asunto
+- descripcion
+- estado
+- fecha_creacion
+
+Propódito:
+Guardar los reportes realizados por la comunidad para hacer seguimiento a cada caso.
+
+
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- rol
+
+Propósito:
+Registrar los usuarios de la plataforma y definir los permisos que tiene cada uno según su rol.

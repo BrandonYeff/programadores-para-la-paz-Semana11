@@ -1,0 +1,8 @@
+	El login permite que una persona ingrese a la plataforma usando sus credenciales y que el
+sistema pueda identificar quién es. Esto ayuda a que cada usuario tenga acceso solo a las funciones
+que le corresponden.
+	Algunas rutas deben estar protegidas porque contienen información que no debería
+estar disponible para cualquier persona.
+	También es importante evitar que se publiquen datos
+sensibles como contraseñas, documentos de identidad, teléfonos, direcciones o cualquier información
+privada de la comunidad.

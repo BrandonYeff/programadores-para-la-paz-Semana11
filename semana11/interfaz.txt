@@ -1,0 +1,10 @@
+La plataforma tendría una página principal donde se puedan ver todos los reportes creados por la
+comunidad.
+
+También incluiría un formulario para registrar un nuevo reporte con un título y una descripción.
+
+Cada reporte tendría un botón para indicar apoyo y un contador que muestre cuántas personas lo
+han respaldado.
+
+Lainterfaz sería sencilla y fácil de usar, mostrando únicamente la información necesaria y sin
+exponer datos personales de los usuarios.

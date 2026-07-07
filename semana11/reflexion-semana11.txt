@@ -1,0 +1,8 @@
+	Una plataforma que busca fortalecer la participación ciudadana necesita una base de datos
+para organizar toda la información y facilitar el seguimiento de reportes, la utenticación de usuarios
+permite que cada persona acceda únicamente a las funciones que le corresponden según su rol, esto
+ayuda a protegr la información y evita accesos no autorizados. También es importante manejar
+correctamente los datos personales para respetar la privacidad de la comunidad, cuando existe un buen
+control de acceso y un registro de las acciones realizadas, es más fácil mantener la transparencia
+y la confianza, de esta forma la plataforma no solo funcioan mejor, sino que también brinda mayor 
+seguridad a quienes la utilizan.
